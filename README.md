@@ -24,3 +24,7 @@ Amazon Reviews Dataset
 
 ## Conclusion
 The project successfully analyzed customer reviews and classified sentiments, helping understand customer opinions and trends.
+## Author
+
+Komal Ram
+GitHub: https://github.com/Komalram345
